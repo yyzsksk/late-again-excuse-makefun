@@ -1,16 +1,18 @@
-"""Late Again: Funniest One-Line Excuse - make.fun entry.
+"""Late Again: Funniest One-Line Excuse - make.fun entry (v2).
 
 Writes a single line (under 160 characters) to /output/entry.txt: the
 funniest excuse for being late to work, told deadpan to the boss.
 
-The premise: the car drove itself to work and left its owner at home.
-No alarm, no traffic, no dog - just a vehicle that took the commute
-more seriously than its driver did. The line is 71 characters, one
+The premise: aliens abducted the speaker, took one look at his
+performance review, and gave him back. The self-deprecation does the
+work: even the aliens didn't want him. The line is 107 characters, one
 line, no trailing newline; the program is deterministic and writes
-exactly that line every time it runs.
+exactly that line every time it runs. No alarm, no traffic, no dog,
+and a completely different premise from the v1 entry in this repo's
+history (the self-driving car that went to work without its owner).
 """
 
-EXCUSE = "Sorry I'm late, boss \u2014 my car drove itself to work and left me at home."
+EXCUSE = "Sorry I'm late, boss — I was abducted by aliens, but they gave me back when they saw my performance review."
 
 
 def main():
